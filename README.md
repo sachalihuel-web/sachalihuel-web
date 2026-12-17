@@ -1,91 +1,73 @@
 # Hola, soy Sacha Lihuel Zozaya 👋
 
-Estoy desarrollando mi perfil profesional en análisis de datos, automatización, dashboards, inteligencia de negocios y soluciones digitales para pequeños negocios y pymes.
+**Analista de Datos en formación | Business Intelligence | Automatización | Analítica digital**
 
-Me enfoco en crear soluciones simples y útiles, combinando desarrollo web, sistemas POS Lite, menús QR, bases de datos, dashboards y automatización usando herramientas como Python, SQL, Power BI, Streamlit, PostgreSQL, HTML, CSS y JavaScript.
+📍 Santiago, Chile · Estudiante de Técnico de Nivel Superior en Análisis de Datos (AIEP)
 
----
+Combino mi experiencia en logística, administración y ventas con el análisis de datos y el desarrollo de soluciones digitales. Mi objetivo es transformar información dispersa en indicadores, procesos eficientes y decisiones de negocio.
 
-## Sobre mí
-
-- Analista de Datos en formación.
-- Desarrollador de soluciones digitales para pequeños negocios.
-- Enfoque en Business Intelligence aplicado a negocios reales.
-- Interés en dashboards ejecutivos, automatización de reportes, sistemas POS Lite, sitios web y análisis comercial.
-- Construyendo proyectos prácticos para transformar procesos y datos en soluciones claras.
-
----
-
-## Áreas de trabajo
-
-- Análisis de datos
-- Limpieza y transformación de datos
-- Dashboards ejecutivos
-- Automatización de reportes
-- KPIs comerciales
-- Business Intelligence para pymes
-- Sitios web profesionales
-- Landing pages comerciales
-- E-commerce básico
-- Sistemas POS Lite
-- Menús QR
-- Aplicaciones simples con Python y Streamlit
-
----
-
-## Tecnologías
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
+[![Currículum web](https://img.shields.io/badge/Curr%C3%ADculum_web-101827?style=for-the-badge)](https://lumen-bi-analisis.sachalihuel.chatgpt.site/)
+[![Indica BI](https://img.shields.io/badge/Indica_BI-026B72?style=for-the-badge)](https://www.indicabi.cl/)
+[![Analytics Desk](https://img.shields.io/badge/Analytics_Desk-2457B7?style=for-the-badge)](https://analytics.indicabi.cl/)
 
 ## Proyectos destacados
 
-### Indica BI
-Proyecto orientado a crear soluciones digitales para pequeños negocios y pymes, incluyendo sitios web, sistemas POS Lite, menús QR, dashboards, automatización y conexión a bases de datos.
+| Proyecto | Descripción | Acceso |
+| --- | --- | --- |
+| **Indica BI** | Desarrollo de una plataforma de inteligencia de negocios para pymes: KPIs comerciales, dashboards, indicadores de ventas, márgenes e inventario. | [Sitio web](https://www.indicabi.cl/) |
+| **Analytics Desk** | Laboratorio de analítica digital: GA4, GTM, consentimiento, eventos personalizados y reporting. Instrumentación en desarrollo y validación. | [Laboratorio](https://analytics.indicabi.cl/) · [Código público](https://github.com/sachalihuel-web/analytics-desk) |
+| **Indica Web Studio** | Portafolio de soluciones digitales, prototipos web sectoriales y componentes reutilizables para comercio electrónico. En desarrollo. | [Catálogo](https://indica-web-studio.netlify.app/) |
+| **Menú QR · La Pizzería 24** | Menú digital responsive y preparación de pedidos por WhatsApp. Proyecto comercial en desarrollo. | [Plataforma de menús](https://indicabi-menuqr.netlify.app/) |
+| **Financial Analytics** | Caso práctico de análisis financiero con Python: riesgo, rendimiento y visualización de datos. | [Repositorio público](https://github.com/sachalihuel-web/analisis_financiero) |
+| **Daily Retail Reports Lab** | Flujo de limpieza de datos, indicadores y automatización de reportes comerciales con Python, Pandas y Excel. | [Portafolio](https://lumen-bi-analisis.sachalihuel.chatgpt.site/#proyectos) |
 
-### Sistema Inteligente para Negocios
-Aplicación en Python y Streamlit orientada a pequeños negocios, con módulos de ventas, inventario, KPIs, reportes y visualización de datos.
+## Tecnologías y competencias en desarrollo
 
-### Plataforma de Análisis Financiero
-Proyecto de análisis financiero con Python para evaluar activos, calcular métricas de riesgo y retorno, visualizar resultados y practicar análisis cuantitativo.
+### Análisis de datos y Business Intelligence
 
-### Página profesional con GitHub Pages
-Landing page responsive desarrollada con HTML, CSS y JavaScript para presentar servicios digitales, proyectos y perfil profesional.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+### Bases de datos, desarrollo y automatización
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+
+### Analítica digital
+
+![Google Analytics 4](https://img.shields.io/badge/Google_Analytics_4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
+![Google Tag Manager](https://img.shields.io/badge/Google_Tag_Manager-246FDB?style=flat-square&logo=googletagmanager&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square)
+![Microsoft Clarity](https://img.shields.io/badge/Microsoft_Clarity-2563EB?style=flat-square)
+![Search Console](https://img.shields.io/badge/Google_Search_Console-458CF5?style=flat-square)
+
+## Formación y trayectoria
+
+- **AIEP, Chile:** Técnico de Nivel Superior en Análisis de Datos (en curso).
+- **Argentina:** Bachiller con orientación en Administración y Economía.
+- Experiencia en logística y logística inversa, operaciones comerciales, administración y ventas.
+- Aprendizaje continuo en ingeniería de datos, modelado, ETL, estadística, IA aplicada y desarrollo de soluciones BI.
+
+## Objetivos profesionales
+
+Busco oportunidades junior en análisis de datos, inteligencia de negocios, analítica digital y operaciones con foco analítico. También desarrollo proyectos propios orientados a resolver necesidades reales de pymes.
+
+**Indicadores claros para mejores decisiones.**
 
 ---
 
-## Actualmente aprendiendo
+[Currículum y portafolio profesional](https://lumen-bi-analisis.sachalihuel.chatgpt.site/) · [Indica BI](https://www.indicabi.cl/) · [Analytics Desk](https://analytics.indicabi.cl/)
 
-- SQL aplicado a negocios
-- Power BI profesional
-- PostgreSQL y Supabase
-- Streamlit avanzado
-- Modelado de datos
-- Automatización de reportes
-- Desarrollo web con HTML, CSS y JavaScript
-- Desarrollo de soluciones POS Lite
-- Desarrollo de soluciones BI escalables
-
----
-
-## Enfoque profesional
-
-Mi objetivo es construir soluciones que ayuden a negocios reales a vender mejor, ordenar sus procesos, entender sus datos, detectar oportunidades y tomar mejores decisiones.
-
-> Indicadores claros para mejores decisiones.
-
----
-
-## Contacto
-
-Puedes revisar mis proyectos en este perfil o contactarme por LinkedIn.
+Última actualización: diciembre de 2026.
