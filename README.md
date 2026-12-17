@@ -1,6 +1,6 @@
 # Hola, soy Sacha Lihuel Zozaya 👋
 
-**Analista Web certificado | Analista de Datos en formación | Business Intelligence | Automatización | Analítica digital**
+**Analista Web certificado | Analista de Datos de Nivel Superior | Business Intelligence | Automatización | Analítica digital**
 
 📍 Santiago, Chile · Estudiante de Técnico de Nivel Superior en Análisis de Datos (AIEP)
 
@@ -83,7 +83,7 @@ Formación previa en informática básica (AMIA / Ministerio de Educación de Ar
 
 ## Objetivos profesionales
 
-Busco oportunidades junior en análisis de datos, inteligencia de negocios, analítica digital y operaciones con foco analítico. También desarrollo proyectos propios orientados a resolver necesidades reales de pymes.
+Busco oportunidades en análisis de datos, inteligencia de negocios, analítica digital y operaciones con foco analítico. También desarrollo proyectos propios orientados a resolver necesidades reales de pymes.
 
 **Indicadores claros para mejores decisiones.**
 
