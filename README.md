@@ -1,6 +1,6 @@
 # Hola, soy Sacha Lihuel Zozaya 👋
 
-**Analista de Datos en formación | Business Intelligence | Automatización | Analítica digital**
+**Analista Web certificado | Analista de Datos en formación | Business Intelligence | Automatización | Analítica digital**
 
 📍 Santiago, Chile · Estudiante de Técnico de Nivel Superior en Análisis de Datos (AIEP)
 
@@ -58,7 +58,28 @@ Combino mi experiencia en logística, administración y ventas con el análisis 
 - **AIEP, Chile:** Técnico de Nivel Superior en Análisis de Datos (en curso).
 - **Argentina:** Bachiller con orientación en Administración y Economía.
 - Experiencia en logística y logística inversa, operaciones comerciales, administración y ventas.
+- Jacobs Express SpA (anteriormente AMS SpA), desde octubre de 2024.
+- Formación en curación de datos acreditada desde al menos 2021; certificación de Analista Web desde noviembre de 2022.
 - Aprendizaje continuo en ingeniería de datos, modelado, ETL, estadística, IA aplicada y desarrollo de soluciones BI.
+
+## Certificaciones y formación complementaria
+
+| Formación | Institución | Fecha |
+| --- | --- | --- |
+| Curador de Datos | Fundación Carlos Slim / SENCE | Aprobado antes del 27/07/2021; fecha exacta no confirmada |
+| Fundamentos de Programación (40 h) | Fundación Telefónica Movistar / SENCE | 29/10/2022 |
+| Analista Web (30 h) | Fundación Telefónica Movistar / SENCE | 05/11/2022 |
+| Fundamentos del análisis empresarial | LinkedIn Learning / PMI | 08/02/2025 |
+| Gestión de proyectos con Microsoft 365 | LinkedIn Learning | 11/02/2025 |
+| Marketing Digital (30 h) | AIEP / Fundación Telefónica Movistar / SENCE | 06/06/2025 |
+| Fundamentos profesionales de análisis empresarial | Microsoft / LinkedIn | 11/05/2026 |
+| Python Essentials 1 | Cisco Networking Academy | 12/05/2026 |
+| Educación Financiera e Inserción Laboral | AIEP / Santander Universidades | 19/10/2026 |
+| IA generativa para mipymes (7 cursos) | CENIA | Noviembre de 2026 |
+
+Formación previa en informática básica (AMIA / Ministerio de Educación de Argentina, 2010) y alfabetización digital (Universidad Autónoma de Entre Ríos, anterior a 2017).
+
+[Consultar ficha de Curador de Datos en SENCE](https://eligemejor.sence.cl/BuscarCursoNuevo/DetalleCursoDcp?curso=ONL-19-01-13-0028) — ficha del curso, no certificado individual.
 
 ## Objetivos profesionales
 
